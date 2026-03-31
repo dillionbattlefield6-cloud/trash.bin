@@ -1,3 +1,12 @@
 {
-    "keyboard.dispatch": "keyCode"
+    "keyboard.dispatch": "keyCode",
+    "chat.includeReferencedInstructions": true,
+    "chat.useNestedAgentsMdFiles": true,
+    "continue.enableConsole": true,
+    "continue.enableQuickActions": true,
+    "continue.enableTabAutocomplete": true,
+    "dotnetAcquisitionExtension.allowInvalidPaths": true,
+    "dotnetAcquisitionExtension.enablePreviewFeatures": true,
+    "git.allowForcePush": true,
+    "git.allowNoVerifyCommit": false
 }

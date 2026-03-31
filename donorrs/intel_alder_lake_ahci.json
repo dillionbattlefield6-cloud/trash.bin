@@ -1,0 +1,101 @@
+{
+  "device_name": "Intel Alder Lake SATA AHCI Controller",
+  "vid": "8086",
+  "did": "7AE2",
+  "class_code": "010601",
+  "revision_id": "11",
+  "subsys_vid": "1043",
+  "subsys_id": "8694",
+  "bar0_size": "8192",
+  "dsn": "0000000000000000",
+
+  "cap_layout": {
+    "pm": 128,
+    "msi": 144,
+    "pcie": 64
+  },
+
+  "extended_capabilities": {
+    "aer_offset": 256,
+    "ltr_offset": 592
+  },
+
+  "iommu_bypass": {
+    "aspm_support": 0,
+    "ext_tag_supported": 1,
+    "no_snoop_en": 1,
+    "max_payload_supported": 0,
+    "phantom_functions": 0,
+    "aux_power_pm": 0,
+    "relaxed_ordering": 0
+  },
+
+  "tlp_analysis": {
+    "capabilities": 463,
+    "link_width": 1,
+    "link_speed": 1,
+    "tx_fifo_depth": 32,
+    "rx_fifo_depth": 32,
+    "dma_bar_offset": 4096,
+    "dma_enabled": true,
+    "max_payload_size": 128,
+    "max_read_request": 4096,
+    "device_behavior": {
+      "typical_burst_size": 256,
+      "supports_msi": true,
+      "supports_msix": false,
+      "completion_timeout_range": "50us-50ms",
+      "avg_mem_read_latency_us": 130,
+      "avg_mem_write_latency_us": 90,
+      "interrupt_pin": "INTA",
+      "power_state": "D0",
+      "ahci_mode": true,
+      "ahci_version": "1.3.1",
+      "ahci_ports_implemented": 2,
+      "ahci_port_signatures": ["no_device", "no_device"],
+      "disk_manager_behavior": "Shows as uninitialized disk in Disk Management",
+      "device_manager_behavior": "Shows as AHCI controller with no attached drives"
+    }
+  },
+
+  "bar0_memory": [
+    {"offset": "0x00",  "value": "0xC4400001", "name": "CAP",  "description": "HBA Capabilities: NCQ, 64-bit, AHCI-only, 2 ports, 32 slots"},
+    {"offset": "0x04",  "value": "0x80000001", "name": "GHC",  "description": "Global Host Control: AHCI Enable=1, IE=0 (interrupts off)"},
+    {"offset": "0x08",  "value": "0x00000000", "name": "IS",   "description": "Interrupt Status: all clear"},
+    {"offset": "0x0C",  "value": "0x00000003", "name": "PI",   "description": "Ports Implemented: port 0 + port 1 active"},
+    {"offset": "0x10",  "value": "0x00010301", "name": "VS",   "description": "AHCI Version: 1.3.1"},
+    {"offset": "0x14",  "value": "0x00000000", "name": "CCC_CTL", "description": "Command Completion Coalescing Control"},
+    {"offset": "0x18",  "value": "0x00000000", "name": "CCC_PORTS", "description": "CCC Ports"},
+    {"offset": "0x1C",  "value": "0x00000000", "name": "EM_LOC",   "description": "Enclosure Management Location"},
+    {"offset": "0x20",  "value": "0x00000000", "name": "EM_CTL",   "description": "Enclosure Management Control"},
+    {"offset": "0x24",  "value": "0xC6000000", "name": "CAP2", "description": "HBA Capabilities Extended: DevSlp, APST, NVMHCI, BOH"},
+    {"offset": "0x28",  "value": "0x00000000", "name": "BOHC", "description": "BIOS/OS Handoff Control: OS owns controller"},
+
+    {"offset": "0x100", "value": "0x00000006", "name": "PxCLB",    "description": "Port 0: Command List Base (will be set by OS)"},
+    {"offset": "0x104", "value": "0x00000000", "name": "PxCLBU",   "description": "Port 0: Command List Base Upper"},
+    {"offset": "0x108", "value": "0x00000000", "name": "PxFB",     "description": "Port 0: FIS Base Address (will be set by OS)"},
+    {"offset": "0x10C", "value": "0x00000000", "name": "PxFBU",    "description": "Port 0: FIS Base Upper"},
+    {"offset": "0x110", "value": "0x00000000", "name": "PxIS",     "description": "Port 0: Interrupt Status: clear"},
+    {"offset": "0x114", "value": "0x00000000", "name": "PxIE",     "description": "Port 0: Interrupt Enable: disabled"},
+    {"offset": "0x118", "value": "0x00000000", "name": "PxCMD",    "description": "Port 0: Command/Status: stopped, no device detected"},
+    {"offset": "0x120", "value": "0x00000040", "name": "PxTFD",    "description": "Port 0: Task File Data: BSY=0, DRQ=0, ERR=0 (idle)"},
+    {"offset": "0x124", "value": "0xFFFFFFFF", "name": "PxSIG",    "description": "Port 0: Signature: 0xFFFFFFFF = no device attached"},
+    {"offset": "0x128", "value": "0x00000000", "name": "PxSSTS",   "description": "Port 0: SATA Status: DET=0 (no device), IPM=0"},
+    {"offset": "0x12C", "value": "0x00000000", "name": "PxSCTL",   "description": "Port 0: SATA Control"},
+    {"offset": "0x130", "value": "0x00000000", "name": "PxSERR",   "description": "Port 0: SATA Error"},
+    {"offset": "0x134", "value": "0x00000000", "name": "PxSACT",   "description": "Port 0: SATA Active (NCQ tags)"},
+    {"offset": "0x138", "value": "0x00000000", "name": "PxCI",     "description": "Port 0: Command Issue"},
+
+    {"offset": "0x180", "value": "0x00000006", "name": "P1xCLB",   "description": "Port 1: Command List Base"},
+    {"offset": "0x184", "value": "0x00000000", "name": "P1xCLBU",  "description": "Port 1: Command List Base Upper"},
+    {"offset": "0x188", "value": "0x00000000", "name": "P1xFB",    "description": "Port 1: FIS Base Address"},
+    {"offset": "0x18C", "value": "0x00000000", "name": "P1xFBU",   "description": "Port 1: FIS Base Upper"},
+    {"offset": "0x190", "value": "0x00000000", "name": "P1xIS",    "description": "Port 1: Interrupt Status"},
+    {"offset": "0x194", "value": "0x00000000", "name": "P1xIE",    "description": "Port 1: Interrupt Enable"},
+    {"offset": "0x198", "value": "0x00000000", "name": "P1xCMD",   "description": "Port 1: Command/Status"},
+    {"offset": "0x1A0", "value": "0x00000040", "name": "P1xTFD",   "description": "Port 1: Task File Data: idle"},
+    {"offset": "0x1A4", "value": "0xFFFFFFFF", "name": "P1xSIG",   "description": "Port 1: Signature: no device"},
+    {"offset": "0x1A8", "value": "0x00000000", "name": "P1xSSTS",  "description": "Port 1: SATA Status: no device"},
+    {"offset": "0x1AC", "value": "0x00000000", "name": "P1xSCTL",  "description": "Port 1: SATA Control"}
+  ]
+}

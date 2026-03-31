@@ -1,0 +1,47 @@
+{
+  "device_name": "Intel AX210 Wi-Fi 6E",
+  "vid": "8086",
+  "did": "2725",
+  "class_code": "028000",
+  "revision_id": "1A",
+  "subsys_vid": "8086",
+  "subsys_id": "0024",
+  "bar0_size": "16384",
+  "dsn": "0000000000000000",
+  "cap_layout": {
+    "pm": 64,
+    "msi": 80,
+    "pcie": 96
+  },
+  "extended_capabilities": {
+    "aer_offset": 256,
+    "ltr_offset": 592
+  },
+  "iommu_bypass": {
+    "aspm_support": 0,
+    "ext_tag_supported": 1,
+    "no_snoop_en": 1,
+    "max_payload_supported": 1,
+    "phantom_functions": 0,
+    "relaxed_ordering": 1
+  },
+  "tlp_analysis": {
+    "capabilities": 463,
+    "link_width": 1,
+    "link_speed": 2,
+    "tx_fifo_depth": 64,
+    "rx_fifo_depth": 64,
+    "dma_bar_offset": 4096,
+    "dma_enabled": true,
+    "max_payload_size": 256,
+    "max_read_request": 4096,
+    "device_behavior": {
+      "typical_burst_size": 256,
+      "supports_msi": true,
+      "supports_msix": true,
+      "completion_timeout_range": "50us-50ms",
+      "avg_mem_read_latency_us": 95,
+      "avg_mem_write_latency_us": 70
+    }
+  }
+}

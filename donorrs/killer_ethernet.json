@@ -1,0 +1,53 @@
+{
+  "device_name": "Killer E2500 Gigabit Ethernet",
+  "vid": "1969",
+  "did": "E0B1",
+  "class_code": "020000",
+  "revision_id": "10",
+  "subsys_vid": "1462",
+  "subsys_id": "7A34",
+  "bar0_size": "4096",
+  "dsn": "0000000000000000",
+  "cap_layout": {
+    "pm": 64,
+    "msi": 80,
+    "pcie": 96
+  },
+  "extended_capabilities": {
+    "aer_offset": 256,
+    "ltr_offset": 592
+  },
+  "iommu_bypass": {
+    "aspm_support": 0,
+    "ext_tag_supported": 1,
+    "no_snoop_en": 1,
+    "max_payload_supported": 1,
+    "phantom_functions": 0,
+    "relaxed_ordering": 1
+  },
+  "tlp_analysis": {
+    "capabilities": 463,
+    "link_width": 1,
+    "link_speed": 1,
+    "tx_fifo_depth": 16,
+    "rx_fifo_depth": 16,
+    "dma_bar_offset": 4096,
+    "dma_enabled": true,
+    "max_payload_size": 128,
+    "max_read_request": 4096,
+    "device_behavior": {
+      "typical_burst_size": 256,
+      "supports_msi": true,
+      "supports_msix": true,
+      "completion_timeout_range": "50us-10ms",
+      "avg_mem_read_latency_us": 149,
+      "avg_mem_write_latency_us": 105
+    }
+  },
+  "msix_bar_mapping": {
+    "table_size": 5,
+    "table_bar": 0,
+    "table_offset": "0x2000",
+    "pba_offset": "0x2050"
+  }
+}

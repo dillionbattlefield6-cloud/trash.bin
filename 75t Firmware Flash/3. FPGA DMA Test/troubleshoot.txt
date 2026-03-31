@@ -1,0 +1,24 @@
+Note that a failed test does not mean the FPGA DMA itself is not working correctly. 
+
+VMM INIT FAILED:
+
+Try Powercycling the PC in wich the DMA is installed. 
+Instructions - 
+Unplug power cable
+Hold power button for 15 sec
+Plug power cable back in
+Turn on
+
+You should also make sure your drivers for the DMA are installed. 
+(Test & Drivers should be installed on the 2ND PC which is connected to the DMA via USB.)
+
+If you are still getting issues please try a different USB cable.
+
+SPEED FAILED:
+
+This issue is usually down to the USB cable, USB Port Connections, or Motherboard/Firmware compatibility. 
+
+Please make sure your USB port supports at least a 3.0 connections. You should also try switching the cable. 
+You could also plug the DMA into the GPU slot and follow the recommended BIOS Settings. 
+
+Please note a FAIL can still mean the DMA is perfectly usable/fine

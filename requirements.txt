@@ -1,0 +1,14 @@
+# Python dependencies installable via pip
+pytest>=7.0
+
+# System dependencies (NOT installable via pip)
+# For GUI (gui.py), you need tkinter:
+#   Ubuntu/Debian:  sudo apt-get install python3-tk
+#   Fedora/RHEL:    sudo dnf install python3-tkinter
+#   macOS (brew):   brew install python-tk
+#
+# For FPGA synthesis, implementation, and bitstream generation:
+#   Xilinx Vivado (download from https://www.xilinx.com/support/download.html)
+#   After installing, source the environment:
+#   Windows: C:\Xilinx\Vivado\<version>\settings64.bat
+#   Linux:   source /opt/Xilinx/Vivado/<version>/settings64.sh

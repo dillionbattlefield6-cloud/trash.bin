@@ -1,0 +1,95 @@
+{
+  "device_name": "Intel Wi-Fi 6 AX200",
+  "vid": "8086",
+  "did": "2723",
+  "class_code": "028000",
+  "revision_id": "1A",
+  "subsys_vid": "8086",
+  "subsys_id": "0084",
+  "bar0_size": "4096",
+  "dsn": "0000000000000000",
+  "cap_layout": {
+    "pm": 64,
+    "msi": 80,
+    "pcie": 96
+  },
+  "extended_capabilities": {
+    "aer_offset": 256,
+    "ltr_offset": 592
+  },
+  "iommu_bypass": {
+    "aspm_support": 0,
+    "ext_tag_supported": 1,
+    "no_snoop_en": 1,
+    "max_payload_supported": 1,
+    "phantom_functions": 0,
+    "relaxed_ordering": 1
+  },
+  "tlp_analysis": {
+    "capabilities": 463,
+    "link_width": 1,
+    "link_speed": 2,
+    "tx_fifo_depth": 64,
+    "rx_fifo_depth": 64,
+    "dma_bar_offset": 4096,
+    "dma_enabled": true,
+    "max_payload_size": 128,
+    "max_read_request": 4096,
+    "device_behavior": {
+      "typical_burst_size": 1514,
+      "supports_msi": true,
+      "supports_msix": true,
+      "completion_timeout_range": "50us-50ms",
+      "avg_mem_read_latency_us": 150,
+      "avg_mem_write_latency_us": 105
+    }
+  },
+  "msix_bar_mapping": {
+    "table_size": 16,
+    "table_bar": 0,
+    "table_offset": "0x2000",
+    "pba_offset": "0x2100"
+  },
+  "bar_regions": {
+    "eeprom_mac0": {
+      "offset": "0x40",
+      "size": 2,
+      "description": "MAC address bytes 0-1 (little-endian)",
+      "default_value": "0x00B0"
+    },
+    "eeprom_mac1": {
+      "offset": "0x42",
+      "size": 2,
+      "description": "MAC address bytes 2-3",
+      "default_value": "0x0D54"
+    },
+    "eeprom_mac2": {
+      "offset": "0x44",
+      "size": 2,
+      "description": "MAC address bytes 4-5",
+      "default_value": "0x1234"
+    },
+    "regulatory_region": {
+      "offset": "0x70",
+      "size": 1,
+      "description": "Regulatory domain: 0x00=World, 0x01=FCC (US), 0x02=CE (EU), 0x03=Japan",
+      "default_value": "0x01"
+    },
+    "rssi_status": {
+      "offset": "0x80",
+      "size": 4,
+      "description": "RSSI signal strength in dBm (signed int, -100 to 0)",
+      "default_value": "0xFFFFFFBA"
+    }
+  },
+  "wifi_capabilities": {
+    "generation": "802.11ax",
+    "ofdma_support": true,
+    "mu_mimo": "2x2",
+    "max_speed_mbps": 2400,
+    "supported_bands": [
+      "2.4GHz",
+      "5GHz"
+    ]
+  }
+}

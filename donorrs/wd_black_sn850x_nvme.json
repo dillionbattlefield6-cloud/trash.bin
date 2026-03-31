@@ -1,0 +1,53 @@
+{
+  "device_name": "WD Black SN850X NVMe SSD",
+  "vid": "15B7",
+  "did": "5030",
+  "class_code": "010802",
+  "revision_id": "01",
+  "subsys_vid": "15B7",
+  "subsys_id": "5030",
+  "bar0_size": "16384",
+  "dsn": "5001B448B8D30001",
+  "cap_layout": {
+    "pm": 128,
+    "msi": 144,
+    "pcie": 64
+  },
+  "extended_capabilities": {
+    "aer_offset": 256,
+    "ltr_offset": 592
+  },
+  "iommu_bypass": {
+    "aspm_support": 0,
+    "ext_tag_supported": 1,
+    "no_snoop_en": 1,
+    "max_payload_supported": 0,
+    "phantom_functions": 0,
+    "relaxed_ordering": 0
+  },
+  "tlp_analysis": {
+    "capabilities": 463,
+    "link_width": 4,
+    "link_speed": 2,
+    "tx_fifo_depth": 128,
+    "rx_fifo_depth": 128,
+    "dma_bar_offset": 4096,
+    "dma_enabled": true,
+    "max_payload_size": 256,
+    "max_read_request": 4096,
+    "device_behavior": {
+      "typical_burst_size": 4096,
+      "supports_msi": true,
+      "supports_msix": true,
+      "completion_timeout_range": "50us-50ms",
+      "avg_mem_read_latency_us": 136,
+      "avg_mem_write_latency_us": 90
+    }
+  },
+  "msix_bar_mapping": {
+    "table_size": 65,
+    "table_bar": 0,
+    "table_offset": "0x2000",
+    "pba_offset": "0x2410"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "device_name": "Intel SATA AHCI Controller",
+  "vid": "8086",
+  "did": "A102",
+  "class_code": "010601",
+  "revision_id": "31",
+  "subsys_vid": "1028",
+  "subsys_id": "06D9",
+  "bar0_size": "4096",
+  "dsn": "0000000000000000",
+  "cap_layout": {
+    "pm": 128,
+    "msi": 144,
+    "pcie": 64
+  },
+  "extended_capabilities": {
+    "aer_offset": 256
+  },
+  "iommu_bypass": {
+    "aspm_support": 0,
+    "ext_tag_supported": 1,
+    "no_snoop_en": 1,
+    "max_payload_supported": 0,
+    "phantom_functions": 0,
+    "aux_power_pm": 0,
+    "relaxed_ordering": 0
+  },
+  "tlp_analysis": {
+    "capabilities": 463,
+    "link_width": 1,
+    "link_speed": 1,
+    "tx_fifo_depth": 32,
+    "rx_fifo_depth": 32,
+    "dma_bar_offset": 4096,
+    "dma_enabled": true,
+    "max_payload_size": 128,
+    "max_read_request": 4096,
+    "device_behavior": {
+      "typical_burst_size": 128,
+      "supports_msi": true,
+      "supports_msix": false,
+      "completion_timeout_range": "50us-10ms",
+      "avg_mem_read_latency_us": 160,
+      "avg_mem_write_latency_us": 115,
+      "interrupt_pin": "INTA",
+      "power_state": "D0",
+      "ahci_mode": true
+    }
+  },
+  "bar0_memory": [
+    [0,  3290439424],
+    [4,  2147483649],
+    [8,  0],
+    [12, 3],
+    [16, 66304],
+    [24, 4294967295],
+    [28, 4294967295],
+    [32, 0],
+    [36, 0],
+    [40, 0],
+    [44, 0],
+    [256, 1610612737],
+    [260, 0],
+    [264, 0],
+    [268, 0],
+    [280, 16],
+    [288, 80],
+    [292, 257],
+    [296, 275]
+  ]
+}

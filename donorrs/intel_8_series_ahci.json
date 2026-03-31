@@ -1,0 +1,81 @@
+{
+  "device_name": "Intel 8 Series SATA AHCI Controller",
+  "vid": "8086",
+  "did": "8C02",
+  "class_code": "010601",
+  "revision_id": "04",
+  "subsys_vid": "1028",
+  "subsys_id": "05BE",
+  "bar0_size": "8192",
+  "dsn": "0000000000000000",
+  "cap_layout": {
+    "pcie": 64,
+    "pm": 128,
+    "msi": 144
+  },
+  "extended_capabilities": {
+    "aer_offset": 256,
+    "ltr_offset": 592
+  },
+  "iommu_bypass": {
+    "aspm_support": 0,
+    "ext_tag_supported": 1,
+    "no_snoop_en": 1,
+    "max_payload_supported": 1,
+    "phantom_functions": 0,
+    "aux_power_pm": 0
+  },
+  "tlp_analysis": {
+    "capabilities": 463,
+    "link_width": 1,
+    "link_speed": 1,
+    "tx_fifo_depth": 16,
+    "rx_fifo_depth": 16,
+    "dma_bar_offset": 4096,
+    "dma_enabled": true,
+    "max_payload_size": 128,
+    "max_read_request": 4096,
+    "device_behavior": {
+      "typical_burst_size": 512,
+      "supports_msi": true,
+      "supports_msix": false,
+      "completion_timeout_range": "50us-10ms",
+      "avg_mem_read_latency_us": 155,
+      "avg_mem_write_latency_us": 110
+    }
+  },
+  "bar0_memory": [
+    [
+      0,
+      3290439424
+    ],
+    [
+      4,
+      2147483648
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      16,
+      66304
+    ],
+    [
+      280,
+      16
+    ],
+    [
+      288,
+      80
+    ],
+    [
+      292,
+      257
+    ],
+    [
+      296,
+      275
+    ]
+  ]
+}

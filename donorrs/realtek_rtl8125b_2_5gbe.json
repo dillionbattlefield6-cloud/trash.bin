@@ -1,0 +1,53 @@
+{
+  "device_name": "Realtek RTL8125B 2.5GbE Controller",
+  "vid": "10EC",
+  "did": "8125",
+  "class_code": "020000",
+  "revision_id": "05",
+  "subsys_vid": "10EC",
+  "subsys_id": "8125",
+  "bar0_size": "4096",
+  "dsn": "0000000000000000",
+  "cap_layout": {
+    "pm": 64,
+    "msi": 80,
+    "pcie": 96
+  },
+  "extended_capabilities": {
+    "aer_offset": 256,
+    "ltr_offset": 592
+  },
+  "iommu_bypass": {
+    "aspm_support": 0,
+    "ext_tag_supported": 1,
+    "no_snoop_en": 1,
+    "max_payload_supported": 1,
+    "phantom_functions": 0,
+    "relaxed_ordering": 1
+  },
+  "tlp_analysis": {
+    "capabilities": 463,
+    "link_width": 1,
+    "link_speed": 2,
+    "tx_fifo_depth": 128,
+    "rx_fifo_depth": 128,
+    "dma_bar_offset": 4096,
+    "dma_enabled": true,
+    "max_payload_size": 256,
+    "max_read_request": 4096,
+    "device_behavior": {
+      "typical_burst_size": 1514,
+      "supports_msi": true,
+      "supports_msix": true,
+      "completion_timeout_range": "50us-50ms",
+      "avg_mem_read_latency_us": 145,
+      "avg_mem_write_latency_us": 100
+    }
+  },
+  "msix_bar_mapping": {
+    "table_size": 4,
+    "table_bar": 0,
+    "table_offset": "0x2000",
+    "pba_offset": "0x2040"
+  }
+}

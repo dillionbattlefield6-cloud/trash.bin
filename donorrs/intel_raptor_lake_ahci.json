@@ -1,0 +1,106 @@
+{
+  "device_name": "Intel Raptor Lake SATA AHCI Controller",
+  "vid": "8086",
+  "did": "7A62",
+  "class_code": "010601",
+  "revision_id": "11",
+  "subsys_vid": "1849",
+  "subsys_id": "7A62",
+  "bar0_size": "8192",
+  "dsn": "0000000000000000",
+
+  "cap_layout": {
+    "pm": 128,
+    "msi": 144,
+    "pcie": 64
+  },
+
+  "extended_capabilities": {
+    "aer_offset": 256,
+    "ltr_offset": 592
+  },
+
+  "iommu_bypass": {
+    "aspm_support": 0,
+    "ext_tag_supported": 1,
+    "no_snoop_en": 1,
+    "max_payload_supported": 0,
+    "phantom_functions": 0,
+    "aux_power_pm": 0,
+    "relaxed_ordering": 0
+  },
+
+  "tlp_analysis": {
+    "capabilities": 463,
+    "link_width": 1,
+    "link_speed": 1,
+    "tx_fifo_depth": 32,
+    "rx_fifo_depth": 32,
+    "dma_bar_offset": 4096,
+    "dma_enabled": true,
+    "max_payload_size": 128,
+    "max_read_request": 4096,
+    "device_behavior": {
+      "typical_burst_size": 256,
+      "supports_msi": true,
+      "supports_msix": false,
+      "completion_timeout_range": "50us-50ms",
+      "avg_mem_read_latency_us": 125,
+      "avg_mem_write_latency_us": 85,
+      "interrupt_pin": "INTA",
+      "power_state": "D0",
+      "ahci_mode": true,
+      "ahci_version": "1.3.1",
+      "ahci_ports_implemented": 4,
+      "ahci_port_signatures": ["no_device", "no_device", "no_device", "no_device"],
+      "disk_manager_behavior": "Shows as uninitialized disk in Disk Management",
+      "device_manager_behavior": "Shows as Standard SATA AHCI Controller under IDE ATA/ATAPI controllers"
+    }
+  },
+
+  "bar0_memory": [
+    {"offset": "0x00",  "value": "0xC4400003", "name": "CAP",  "description": "HBA Capabilities: NCQ, 64-bit, AHCI-only, 4 ports, 32 slots"},
+    {"offset": "0x04",  "value": "0x80000001", "name": "GHC",  "description": "Global Host Control: AHCI Enable=1"},
+    {"offset": "0x08",  "value": "0x00000000", "name": "IS",   "description": "Interrupt Status: clear"},
+    {"offset": "0x0C",  "value": "0x0000000F", "name": "PI",   "description": "Ports Implemented: ports 0-3 active"},
+    {"offset": "0x10",  "value": "0x00010301", "name": "VS",   "description": "AHCI Version 1.3.1"},
+    {"offset": "0x14",  "value": "0x00000000", "name": "CCC_CTL"},
+    {"offset": "0x18",  "value": "0x00000000", "name": "CCC_PORTS"},
+    {"offset": "0x1C",  "value": "0x00000000", "name": "EM_LOC"},
+    {"offset": "0x20",  "value": "0x00000000", "name": "EM_CTL"},
+    {"offset": "0x24",  "value": "0xC6000000", "name": "CAP2", "description": "DevSlp, APST, BOH support"},
+    {"offset": "0x28",  "value": "0x00000000", "name": "BOHC", "description": "OS owns controller"},
+
+    {"offset": "0x100", "value": "0x00000000", "name": "P0CLB"},
+    {"offset": "0x108", "value": "0x00000000", "name": "P0FB"},
+    {"offset": "0x110", "value": "0x00000000", "name": "P0IS"},
+    {"offset": "0x114", "value": "0x00000000", "name": "P0IE"},
+    {"offset": "0x118", "value": "0x00000000", "name": "P0CMD",  "description": "Port stopped, no device"},
+    {"offset": "0x120", "value": "0x00000040", "name": "P0TFD",  "description": "Idle"},
+    {"offset": "0x124", "value": "0xFFFFFFFF", "name": "P0SIG",  "description": "No device signature"},
+    {"offset": "0x128", "value": "0x00000000", "name": "P0SSTS", "description": "DET=0, no device"},
+    {"offset": "0x12C", "value": "0x00000000", "name": "P0SCTL"},
+    {"offset": "0x130", "value": "0x00000000", "name": "P0SERR"},
+
+    {"offset": "0x180", "value": "0x00000000", "name": "P1CLB"},
+    {"offset": "0x188", "value": "0x00000000", "name": "P1FB"},
+    {"offset": "0x198", "value": "0x00000000", "name": "P1CMD"},
+    {"offset": "0x1A0", "value": "0x00000040", "name": "P1TFD"},
+    {"offset": "0x1A4", "value": "0xFFFFFFFF", "name": "P1SIG"},
+    {"offset": "0x1A8", "value": "0x00000000", "name": "P1SSTS"},
+
+    {"offset": "0x200", "value": "0x00000000", "name": "P2CLB"},
+    {"offset": "0x208", "value": "0x00000000", "name": "P2FB"},
+    {"offset": "0x218", "value": "0x00000000", "name": "P2CMD"},
+    {"offset": "0x220", "value": "0x00000040", "name": "P2TFD"},
+    {"offset": "0x224", "value": "0xFFFFFFFF", "name": "P2SIG"},
+    {"offset": "0x228", "value": "0x00000000", "name": "P2SSTS"},
+
+    {"offset": "0x280", "value": "0x00000000", "name": "P3CLB"},
+    {"offset": "0x288", "value": "0x00000000", "name": "P3FB"},
+    {"offset": "0x298", "value": "0x00000000", "name": "P3CMD"},
+    {"offset": "0x2A0", "value": "0x00000040", "name": "P3TFD"},
+    {"offset": "0x2A4", "value": "0xFFFFFFFF", "name": "P3SIG"},
+    {"offset": "0x2A8", "value": "0x00000000", "name": "P3SSTS"}
+  ]
+}

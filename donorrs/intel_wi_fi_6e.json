@@ -1,0 +1,99 @@
+{
+  "device_name": "Intel Wi-Fi 6E AX211",
+  "vid": "8086",
+  "did": "51F0",
+  "class_code": "028000",
+  "revision_id": "11",
+  "subsys_vid": "8086",
+  "subsys_id": "0090",
+  "bar0_size": "16384",
+  "dsn": "0000000000000000",
+  "cap_layout": {
+    "pm": "0x40",
+    "msi": "0x50",
+    "pcie": "0x70",
+    "msix": "0x90"
+  },
+  "extended_capabilities": {
+    "aer_offset": 256,
+    "ltr_offset": 592
+  },
+  "iommu_bypass": {
+    "aspm_support": 0,
+    "ext_tag_supported": 1,
+    "no_snoop_en": 1,
+    "max_payload_supported": 1,
+    "phantom_functions": 0,
+    "relaxed_ordering": 1
+  },
+  "tlp_analysis": {
+    "capabilities": 463,
+    "link_width": 1,
+    "link_speed": 1,
+    "tx_fifo_depth": 32,
+    "rx_fifo_depth": 32,
+    "dma_bar_offset": 4096,
+    "dma_enabled": true,
+    "max_payload_size": 128,
+    "max_read_request": 4096,
+    "device_behavior": {
+      "typical_burst_size": 256,
+      "supports_msi": true,
+      "supports_msix": true,
+      "msix_vectors": 16,
+      "completion_timeout_range": "50us-50ms",
+      "avg_mem_read_latency_us": 155,
+      "avg_mem_write_latency_us": 110
+    }
+  },
+  "msix_bar_mapping": {
+    "table_size": 16,
+    "table_bar": 0,
+    "table_offset": "0x2000",
+    "pba_bar": 0,
+    "pba_offset": "0x2100"
+  },
+  "bar_regions": {
+    "eeprom_mac0": {
+      "offset": "0x40",
+      "size": 2,
+      "description": "MAC address bytes 0-1 (little-endian)",
+      "default_value": "0x00B0"
+    },
+    "eeprom_mac1": {
+      "offset": "0x42",
+      "size": 2,
+      "description": "MAC address bytes 2-3",
+      "default_value": "0x0D54"
+    },
+    "eeprom_mac2": {
+      "offset": "0x44",
+      "size": 2,
+      "description": "MAC address bytes 4-5",
+      "default_value": "0x5678"
+    },
+    "regulatory_region": {
+      "offset": "0x70",
+      "size": 1,
+      "description": "Regulatory domain: 0x00=World, 0x01=FCC (US), 0x02=CE (EU), 0x03=Japan",
+      "default_value": "0x01"
+    },
+    "rssi_status": {
+      "offset": "0x80",
+      "size": 4,
+      "description": "RSSI signal strength in dBm (signed int, -100 to 0)",
+      "default_value": "0xFFFFFFC4"
+    }
+  },
+  "wifi_capabilities": {
+    "generation": "802.11ax",
+    "ofdma_support": true,
+    "mu_mimo": "2x2",
+    "max_speed_mbps": 2400,
+    "supported_bands": [
+      "2.4GHz",
+      "5GHz",
+      "6GHz"
+    ]
+  }
+}
